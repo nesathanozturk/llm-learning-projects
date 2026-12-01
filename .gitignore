@@ -1,0 +1,15 @@
+# Secrets (API keys) - never commit
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Local notes for the coding assistant
+AGENTS.md

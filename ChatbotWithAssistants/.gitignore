@@ -1,0 +1,16 @@
+# Secrets (API keys) - never commit
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Created at runtime (ID of your own OpenAI knowledge base)
+knowledge_base.json
+assistant.json
